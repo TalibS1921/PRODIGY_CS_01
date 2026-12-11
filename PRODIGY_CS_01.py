@@ -1,14 +1,12 @@
 def caesar_cipher(text, shift, mode):
 
     result = ""
-
-    # Reverse the shift for decryption
+    
     if mode == "decrypt":
         shift = -shift
 
     for char in text:
 
-        # Check uppercase letters
         if char.isupper():
 
             new_char = chr(
@@ -18,7 +16,6 @@ def caesar_cipher(text, shift, mode):
 
             result += new_char
 
-        # Check lowercase letters
         elif char.islower():
 
             new_char = chr(
@@ -27,18 +24,13 @@ def caesar_cipher(text, shift, mode):
             )
 
             result += new_char
-
-        # Preserve spaces, numbers and symbols
+   
         else:
             result += char
 
     return result
 
-
-# Main program
-print("====================================")
 print("     CAESAR CIPHER TOOL")
-print("====================================")
 
 while True:
 
